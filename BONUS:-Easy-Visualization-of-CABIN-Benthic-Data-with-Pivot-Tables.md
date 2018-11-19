@@ -10,7 +10,7 @@ Next, under the values tab, click the drop-down arrow on the Sum of Count bar an
 
 ![](https://github.com/timbernottim/images/blob/master/value_field_settings.JPG)
 
-To ease the navigation of the pivot table, insert two Slicers under the PivotTable tools tab, one for the Site value and one for the year value. Next, insert a stacked bar plot under Insert > Insert Column or bar chart (top left under chart type pictures) > Stacked column. Now, you can select the sites and years of your choice using the slicers you created and they will be visualized automatically with the stacked bar plot. 
+To ease the navigation of the pivot table, insert two Slicers under the PivotTable tools tab, one for the Site value and one for the year value. Next, insert a stacked bar plot under Insert > Insert Column or bar chart (top left under chart type pictures) > Stacked column. Now, you can select the sites and years of your choice using the slicers you created and they will be visualized automatically with the stacked bar plot. An example file for the above instructions may be found in the code section of the github page entitled `benthic_matched_mda01_data_PivotTable_visualization_example.xlsx`
 
 _Note: The annoying grey buttons on the chart can be removed by de-selecting the Field Buttons tab under the PivotChart Tools header_
 
