@@ -1,7 +1,9 @@
+## Introduction
 Link: [Visualization App](https://timbernottim.shinyapps.io/Visualization_App/)
 
 Struggle with the pivot tables? No fear! Simply upload the dataset you are interested in into my visualization application, select the sites you want and the years and press visualize. This will produce a summary table which you can download and a stacked bar plot to spark new ideas regarding the CABIN database. 
 
+## App Tutorial
 ![](https://github.com/timbernottim/images/blob/master/start_page_visualizationapp.JPG)
 
 This is the first page you see on start-up. Click the 'Browse...' button and go into the folder where you saved the matched benthic macroinvertebrate files and upload the file of your choice. Then, select the sites you are interested in under 'Select sites of interest:' 
