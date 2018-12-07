@@ -18,4 +18,6 @@ The summarised data may be viewed and downloaded directly below the figure outpu
 
 ![](https://github.com/timbernottim/images/blob/master/summary_data.JPG)
 
+_Note, taxa which are displayed as NA are present, they simply have not been identified to the taxonomic level you have specified._
+
  
